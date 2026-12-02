@@ -1,21 +1,21 @@
 {
   "backbone": "tf_efficientnetv2_s.in21k_ft_in1k",
-  "temperature": 0.547371,
+  "temperature": 0.55381,
   "calibration": {
-    "temperature": 0.547371,
-    "nll_before": 0.139808,
-    "nll_after": 0.007133,
-    "ece_before": 0.126467,
-    "ece_after": 0.001407
+    "temperature": 0.55381,
+    "nll_before": 0.141615,
+    "nll_after": 0.009929,
+    "ece_before": 0.126166,
+    "ece_after": 0.001201
   },
   "ood": {
     "has_ood_eval": true,
     "confidence_threshold": 0.8,
-    "energy_threshold": -5.7724,
-    "conf_auroc": 0.9933,
-    "conf_fpr_at_95tpr": 0.0193,
-    "energy_auroc": 0.9901,
-    "energy_fpr_at_95tpr": 0.038
+    "energy_threshold": -5.63,
+    "conf_auroc": 0.9927,
+    "conf_fpr_at_95tpr": 0.024,
+    "energy_auroc": 0.9924,
+    "energy_fpr_at_95tpr": 0.0347
   },
   "gradcam_pytorch_vs_cam_corr": 1.0
 }

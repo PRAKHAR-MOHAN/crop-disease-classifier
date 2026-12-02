@@ -53,10 +53,10 @@
     0.224,
     0.225
   ],
-  "temperature": 0.547371,
+  "temperature": 0.55381,
   "confidence_threshold": 0.8,
-  "energy_threshold": -10.0,
-  "plant_gate_threshold": 0.15,
+  "energy_threshold": -5.63,
+  "plant_gate_threshold": 0.45,
   "outputs": [
     "logits",
     "cam_maps"
